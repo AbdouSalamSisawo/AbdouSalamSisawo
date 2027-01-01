@@ -191,7 +191,7 @@ The full list, with certificates, is on [my portfolio](https://www.asisawo.tech/
 
 ---
 
-## 📊 GitHub Stats
+## GitHub stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdouSalamSisawo&theme=tokyonight" width="98%" alt="Profile summary" />
