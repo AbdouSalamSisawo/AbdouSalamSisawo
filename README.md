@@ -173,18 +173,20 @@ Also on GitHub: [Adult Income Classifier](https://github.com/AbdouSalamSisawo/ad
 - Second place (team), Islamic Quiz, Ramadhan Closing Fest 2025
 
 <details>
-<summary><b>📜 Certifications (click to expand)</b></summary>
+<summary><b>Certifications (click to expand)</b></summary>
 <br/>
 
-| Issuer | Certifications |
+| Issuer | Completed |
 |---|---|
-| **IBM** | [Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) · [Data Analysis with Python](https://coursera.org/verify/400HPMT3E1KI) · [Databases & SQL for Data Science](https://coursera.org/verify/EF5GQ497OQ8X) · [Python for Data Science & AI](https://coursera.org/verify/7KNI6TWNXIKO) · Machine Learning with Python · Data Visualization with Python |
-| **Anthropic** | [Claude Code in Action](https://academy.claude.com/verify/2c4bd77811d27ea3d74751699f0d117c) · [Claude Code 101](https://academy.claude.com/verify/141d1e1f57effff7cec35eb149798443) · [Claude Platform 101](https://academy.claude.com/verify/9e525e754714292889e07f8ba3a48eb0) · [AI Fluency: Framework & Foundations](https://academy.claude.com/verify/0bd6e567d4d94f64870f0d12c37d249f) |
-| **Google** | [Google AI Essentials](https://coursera.org/verify/specialization/GSKPAQT9ICPF) · [Google Prompting Essentials](https://coursera.org/verify/specialization/LXG5BGFKBAL6) |
-| **DataCamp** | [GitHub Foundations](https://www.datacamp.com/completed/statement-of-accomplishment/track/af231aa0d81f7881936dbd9caba03b733681893e) · [Intermediate Git](https://www.datacamp.com/completed/statement-of-accomplishment/course/3592d3daff72e685dc24cc45427a632497447876) |
-| **Other** | GCI World: Data Science & ML (Matsuo Lab, University of Tokyo) · [Blockchain & Digital Trust (MIMOS)](https://certasign.malaysiablockchain.my/verify?id=CERT-20260910-C2DB0C) · DataMites Data Science Bootcamp |
+| Anthropic | [Claude Code in Action](https://academy.claude.com/verify/2c4bd77811d27ea3d74751699f0d117c) · [Claude Code 101](https://academy.claude.com/verify/141d1e1f57effff7cec35eb149798443) · [Claude Platform 101](https://academy.claude.com/verify/9e525e754714292889e07f8ba3a48eb0) · [AI Fluency: Framework & Foundations](https://academy.claude.com/verify/0bd6e567d4d94f64870f0d12c37d249f) |
+| IBM | [Data Analysis with Python](https://coursera.org/verify/400HPMT3E1KI) · [Databases and SQL for Data Science](https://coursera.org/verify/EF5GQ497OQ8X) · [Python for Data Science & AI](https://coursera.org/verify/7KNI6TWNXIKO) · [Python Project for Data Science](https://coursera.org/verify/9EK4T3XV9S5M) |
+| Google | [Google AI Essentials](https://coursera.org/verify/specialization/GSKPAQT9ICPF) · [Google Prompting Essentials](https://coursera.org/verify/specialization/LXG5BGFKBAL6) |
+| DataCamp | [GitHub Foundations](https://www.datacamp.com/completed/statement-of-accomplishment/track/af231aa0d81f7881936dbd9caba03b733681893e) |
+| Other | Aspire Leaders Program 2026 (Aspire Institute) · [Blockchain & Digital Trust (MIMOS)](https://certasign.malaysiablockchain.my/verify?id=CERT-20260910-C2DB0C) · DataMites Data Science Bootcamp |
 
-<p align="center"><a href="https://sisawo-dev-portfolio.vercel.app/certifications">→ All 35 certifications</a></p>
+In progress: [IBM Data Science Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-science) (7 courses done) and GCI World: Data Science & Machine Learning (Matsuo Lab, University of Tokyo).
+
+The full list, with certificates, is on [my portfolio](https://www.asisawo.tech/certifications).
 </details>
 
 ---
