@@ -4,23 +4,25 @@
 </p>
 
 <p align="center">
-  <a href="https://sisawo-dev-portfolio.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Open+to+a+6-month+internship+from+March+2027;Open+to+AI%2FML+Research+Assistant+roles;ML+Engineering+Intern+%40+FlyRank+AI;Computer+Science+(Hons)+%40+AIU%2C+Malaysia;Building+full-stack+%26+machine+learning+systems;Researching+explainable+AI+(SHAP)" alt="Typing intro" />
+  <a href="https://www.asisawo.tech">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Open+to+a+6-month+internship+from+March+2027;Available+for+remote+roles+now;Computer+Science+(Hons)+%40+AIU%2C+Malaysia;Machine+learning+and+explainable+AI;Full-stack+apps+with+React%2C+Next.js+and+Supabase" alt="Open to a 6-month internship from March 2027. Available for remote roles now." />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://sisawo-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.asisawo.tech"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.asisawo.tech/cv"><img src="https://img.shields.io/badge/CV-1e3a8a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
   <a href="https://www.linkedin.com/in/abdou-salam-sisawo-a09b95337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:abdousalamsisawo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://orcid.org/0009-0001-1130-2384"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://www.instagram.com/salam_sisawo/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center">
-  <a href="mailto:abdousalamsisawo@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20internships-6%20months%20from%20Mar%202027-22c55e?style=flat-square&logo=handshake&logoColor=white" alt="Open to a 6-month internship from March 2027" /></a>
+  <a href="mailto:abdousalamsisawo@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20internships-6%20months%20from%20Mar%202027-22c55e?style=flat-square" alt="Open to a 6-month internship from March 2027" /></a>
   <img src="https://komarev.com/ghpvc/?username=AbdouSalamSisawo&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/AbdouSalamSisawo?label=Followers&style=flat-square&color=1e3a8a&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/Location-Alor%20Setar%2C%20Malaysia-334155?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-Alor%20Setar%2C%20Malaysia-334155?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Alor Setar, Malaysia" />
 </p>
 
 ---
