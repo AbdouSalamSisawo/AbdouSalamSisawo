@@ -29,9 +29,7 @@
 
 ## About me
 
-I'm a final-year Computer Science (Honours) student at Albukhary International University (AIU) in Malaysia, originally from Banjul, The Gambia. I build web apps and machine learning systems, and my research is mostly about checking what a model has really learned and explaining its decisions.
-
-In December 2026 a voting platform I built ran a real student election at my university, with 469 students casting a ballot. The same month my first journal article as a co-author was published, and a second paper was accepted.
+I'm a final-year Computer Science student at Albukhary International University (AIU). I build web apps and machine learning systems, and I research how to explain what models learn.
 
 Right now I'm working on:
 
