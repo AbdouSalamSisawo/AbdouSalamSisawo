@@ -65,57 +65,59 @@ Right now I'm working on:
 
 ---
 
-## 🚀 Featured Projects
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Adult Income Classifier</h3>
-      Deployed ML app predicting whether income exceeds $50K from UCI Adult census data. A Decision Tree served by <b>FastAPI</b>, with a static web frontend.<br/><br/>
-      📈 <b>Recall 0.84 · F1 0.69</b> on the &gt;50K class, ahead of Naïve Bayes<br/><br/>
-      <a href="https://adult-income-classifier-web.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/AbdouSalamSisawo/adult-income-classifier"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+      <h3>AIU SBSS Student Election System</h3>
+      The voting platform for the SBSS Student Committee election on 11 December 2026. 469 of 789 eligible students voted for 9 seats among 29 candidates, with secret ballots and results the same night. I load tested it before polling day, and when the main service went down at midday I moved the live election to a standby database in 37 minutes with every recorded vote kept.<br/><br/>
+      <sub>React · TypeScript · Supabase · PostgreSQL · k6 · Vitest</sub><br/><br/>
+      <a href="https://aiu-sbss-elections.vercel.app/"><img src="https://img.shields.io/badge/Live%20Site-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="Live site" /></a>
+      <a href="https://www.asisawo.tech/projects/aiu-sbss-voting-system"><img src="https://img.shields.io/badge/Case%20Study-334155?style=flat-square" alt="Case study" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🕌 AL-QISC Website</h3>
-      Official platform of the Al-Quran and Islamic Club at AIU, rebuilt from a static page into a full-stack <b>Next.js + Firebase</b> app with an admin console and a content feed shared with the mobile app.<br/><br/>
-      🧪 Tested with Playwright and Vitest<br/><br/>
-      <a href="https://www.alqisc.com"><img src="https://img.shields.io/badge/Live%20Site-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/AlQISC-AIU/Alqisc-website"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚢 CargoTrust AI</h3>
-      Shipping document verification that checks every Shipping Instruction against its draft Bill of Lading before issue. Reads emails, PDFs, Word, Excel and scanned documents, flags discrepancies, drafts the customer reply and routes uncertain cases to human review. Built for the Averis × Monash 2026 hackathon.<br/><br/>
-      🧩 Next.js · TypeScript · PostgreSQL · Tesseract OCR · Claude<br/><br/>
-      <a href="https://cargotrust-ai.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/AbdouSalamSisawo/CargoTrust-AI-Shipping-Verifier"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 AI-Powered FYP Repository</h3>
-      Knowledge management system for final year projects with <b>semantic search</b>, embeddings-based similarity checks, summarisation and keyword extraction.<br/><br/>
-      🧩 Laravel · Angular · MySQL · Embeddings<br/><br/>
-      <img src="https://img.shields.io/badge/Status-In%20Progress-f59e0b?style=flat-square" />
+      <h3>ThreatLens AI</h3>
+      Checks a link before you click it. A gradient-boosted model reads 57 signals from the address alone, never opens the page, and shows how much each signal moved the score. It catches 84.5% of phishing links on domains it never saw in training. Retraining cut false alarms on real sign-in pages from about 84% to about 20%.<br/><br/>
+      <sub>Python · FastAPI · scikit-learn · React · TypeScript · Supabase · Docker</sub><br/><br/>
+      <a href="https://threatlens-sisawo.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/AbdouSalamSisawo/ThreatLens-AI"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ ThreatLens AI</h3>
-      Explainable phishing URL detection. A trained <b>Extra Trees</b> model classifies a URL from 33 lexical features without ever contacting the site, then explains <b>why</b> it got that verdict and gives safety guidance. Built for MMC Upstart 2026 Catalyst.<br/><br/>
-      🧩 React · TypeScript · FastAPI · scikit-learn · Supabase<br/><br/>
-      <a href="https://github.com/AbdouSalamSisawo/ThreatLens-AI"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+      <h3>CargoTrust AI</h3>
+      Compares each Shipping Instruction with its draft Bill of Lading before the bill is issued, flags mismatches in seven fields and drafts the amendment request. Anything it can't read or decide goes to a person with the evidence. Built for the Averis x Monash 2026 hackathon, where it found all 46 planted errors in the 520-email benchmark.<br/><br/>
+      <sub>Next.js · TypeScript · Node.js · PostgreSQL · Tesseract OCR · Claude API</sub><br/><br/>
+      <a href="https://cargotrust-ai.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/AbdouSalamSisawo/CargoTrust-AI-Shipping-Verifier"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🛍️ Customer Shopping Behavior Analysis</h3>
-      End-to-end retail analytics on 3,900 transactions: Python prep, 10 business questions in <b>MySQL</b> (CTEs, window functions), and an interactive <b>Power BI</b> dashboard.<br/><br/>
-      🧩 Python · pandas · Jupyter Notebook · MySQL · Power BI<br/><br/>
-      <a href="https://github.com/AbdouSalamSisawo/Customer-Shopping-Behavior-Analysis"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+      <h3>FYP Hub</h3>
+      My final-year project, built by a team of three. It lets AIU computing students form groups, find a supervisor, submit proposals and keep a signed logbook. Past projects go into an archive with semantic search, and new proposals are checked for similarity against it.<br/><br/>
+      <sub>Angular · Laravel · PostgreSQL · FastAPI · sentence-transformers</sub><br/><br/>
+      <a href="https://fyphub.aiusms.com/"><img src="https://img.shields.io/badge/Live%20Site-0ea5e9?style=flat-square&logo=angular&logoColor=white" alt="Live site" /></a>
+      <img src="https://img.shields.io/badge/Status-In%20Progress-f59e0b?style=flat-square" alt="Status: in progress" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AL-QISC Website</h3>
+      The website of AIU's Al-Quran and Islamic Club. I led the developer team that turned a static page into a full-stack platform with an admin console, sharing one backend with the club's mobile app.<br/><br/>
+      <sub>Next.js · TypeScript · Firebase · Tailwind CSS · Playwright</sub><br/><br/>
+      <a href="https://www.alqisc.com"><img src="https://img.shields.io/badge/Live%20Site-0ea5e9?style=flat-square&logo=vercel&logoColor=white" alt="Live site" /></a>
+      <a href="https://github.com/AlQISC-AIU/Alqisc-website"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Social Media Content Studio</h3>
+      Turns a web page, note, PDF or YouTube video into a LinkedIn post and an X thread. Drafts use only what the source says, and nothing leaves the studio until you approve it.<br/><br/>
+      <sub>Next.js · TypeScript · Python · Motia · PostgreSQL</sub><br/><br/>
+      <a href="https://github.com/AbdouSalamSisawo/social-media-content-automation"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://sisawo-dev-portfolio.vercel.app/projects"><b>→ See all projects on my portfolio</b></a></p>
+Also on GitHub: [Adult Income Classifier](https://github.com/AbdouSalamSisawo/adult-income-classifier) ([live demo](https://adult-income-classifier-web.vercel.app)) and [Customer Shopping Behavior Analysis](https://github.com/AbdouSalamSisawo/Customer-Shopping-Behavior-Analysis). More projects, with case studies, are on [my portfolio](https://www.asisawo.tech/projects).
 
 ---
 
