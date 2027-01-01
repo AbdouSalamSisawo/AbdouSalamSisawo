@@ -136,12 +136,14 @@ Also on GitHub: [Adult Income Classifier](https://github.com/AbdouSalamSisawo/ad
 
 ---
 
-## 🔬 Research
+## Research
 
-| Paper | Role | Status |
+| Paper | My role | Status |
 |---|---|---|
-| **Exploring Explainable Machine Learning for Predicting Social Entrepreneurship Intention among University Students**<br/><sub>Logistic Regression · Random Forest · XGBoost · SHAP</sub> | First & corresponding author | 🎤 Presented at **ISBCE 2026**, publication in progress |
-| **DNA Sequence Classification Using Attention-Based Deep Learning: A Rigorous, Leak-Free Comparative Study**<br/><sub>6-mer encoding · CNN–Bi-LSTM–GRU–Attention</sub> | Co-author | ✍️ Manuscript in preparation |
+| [**Institutionalising Entrepreneurial Leadership Competencies for Social Enterprise Continuity**](https://journal.feb-unm.com/index.php/PJER/article/view/431)<br/><sub>Qualitative case study of two Malaysian social enterprises</sub> | Fourth author | Published, Pinisi Journal of Entrepreneurship Review 4(4), Dec 2026 |
+| [**Homology Recognition, Not Family-Level Learning: A Homology-Aware Benchmark of k-mer and Deep Models for DNA Gene-Family Classification**](https://www.asisawo.tech/research/dna-sequence-classification-attention)<br/><sub>Once related sequences are kept out of training, every model drops to 19-46% macro-F1</sub> | Third author | Accepted for journal publication, Dec 2026 |
+| [**Exploring Explainable Machine Learning for Predicting Social Entrepreneurship Intention among University Students: A Pilot Feasibility Study**](https://www.asisawo.tech/research/explainable-ml-social-entrepreneurship-intention)<br/><sub>Logistic Regression, Random Forest and XGBoost on 302 students, explained with SHAP</sub> | First and corresponding author | Presented at ISBCE 2026, journal publication in progress |
+| [**Data-Collection Shortcuts in Lexical Phishing URL Detection: Measurement and the Limits of Repair**](https://github.com/AbdouSalamSisawo/Research_04_Phishing-url-detection-ML)<br/><sub>ROC-AUC fell from 0.950 to 0.746 on a newer external dataset, and the paper traces why</sub> | Co-author | Manuscript in preparation |
 
 ---
 
