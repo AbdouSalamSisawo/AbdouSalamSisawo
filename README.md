@@ -102,6 +102,21 @@ Right now I'm working on:
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>Healthcare Analytics Dashboard</h3>
+      A seven-page dashboard for exploring 101,766 hospital stays of patients with diabetes across 130 US hospitals: who was admitted, what care they got and who came back within 30 days. We cleaned the data without dropping a row. Team of two.<br/><br/>
+      <sub>Python · pandas · Streamlit · Plotly · pytest</sub><br/><br/>
+      <a href="https://diabetes-readmission-analytics.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Dashboard-0ea5e9?style=flat-square&logo=streamlit&logoColor=white" alt="Live dashboard" /></a>
+      <a href="https://github.com/AbdouSalamSisawo/diabetes-readmission-healthcare-analytics"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Home Credit Default Risk</h3>
+      My entry for the GCI World 2026 machine learning competition: predicting which loan applicants will struggle to repay. A blend of LightGBM, CatBoost and XGBoost reached a cross-validated ROC-AUC of 0.768, up from a baseline of about 0.70. The biggest gain came from working out each loan's implied interest rate.<br/><br/>
+      <sub>Python · LightGBM · CatBoost · XGBoost</sub><br/><br/>
+      <a href="https://github.com/AbdouSalamSisawo/Competition-GCI-World-2026-Machine-Learning"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>AL-QISC Website</h3>
       The website of AIU's Al-Quran and Islamic Club. I led the developer team that turned a static page into a full-stack platform with an admin console, sharing one backend with the club's mobile app.<br/><br/>
       <sub>Next.js · TypeScript · Firebase · Tailwind CSS · Playwright</sub><br/><br/>
