@@ -150,13 +150,16 @@ Also on GitHub: [Adult Income Classifier](https://github.com/AbdouSalamSisawo/ad
 
 ---
 
-## 💼 Experience & Leadership
+## Experience and leadership
 
-- **ML Engineering Intern**, FlyRank AI · *Jul 2026 – present* · Remote
-- **First Deputy EXCO, ICT & Technical**, AL-QISC, AIU · *Nov 2025 – present*
-- **Head of Welfare & Engagement**, School of Computing and Informatics Committee · *Dec 2025 – present*
-- **Global Maybank #Mbassador** · *Apr 2026 – present*
-- **Tutor**, Exploratory Data Analysis Bootcamp (SCI Committee × 3ZERO Club)
+| Role | Where | When |
+|---|---|---|
+| ML Engineering Intern (remote) | FlyRank AI | Jul 2026 - Dec 2026 |
+| First Deputy EXCO, ICT and Technical | Al-Quran and Islamic Club (AL-QISC), AIU | Nov 2025 - Dec 2026 |
+| Head of Welfare and Engagement | School of Computing and Informatics Committee, AIU | Dec 2025 - Dec 2026 |
+| Executive, Planning and Development | AIU Orators Club | Jan 2026 - present |
+| Student ambassador (#Mbassador) | Maybank | Apr 2026 - Dec 2026 |
+| Instructor, [Exploratory Data Analysis Bootcamp](https://github.com/AbdouSalamSisawo/TensorOrbit-EDA-Bootcamp) | SCI Committee and 3ZERO Club, AIU | Aug 2026 |
 
 ---
 
