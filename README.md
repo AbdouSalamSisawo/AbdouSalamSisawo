@@ -43,28 +43,6 @@ Right now I'm working on:
 
 ---
 
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,php,js,ts,html,css,mysql&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,tailwind,laravel,flutter,firebase&theme=dark" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=sklearn,git,github,vscode,vercel&theme=dark" alt="Tools" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" />
-  <img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-</p>
-
----
-
 ## Featured projects
 
 <table>
@@ -144,6 +122,31 @@ Also on GitHub: [Adult Income Classifier](https://github.com/AbdouSalamSisawo/ad
 | [**Homology Recognition, Not Family-Level Learning: A Homology-Aware Benchmark of k-mer and Deep Models for DNA Gene-Family Classification**](https://www.asisawo.tech/research/dna-sequence-classification-attention)<br/><sub>Once related sequences are kept out of training, every model drops to 19-46% macro-F1</sub> | Third author | Accepted for journal publication, Dec 2026 |
 | [**Exploring Explainable Machine Learning for Predicting Social Entrepreneurship Intention among University Students: A Pilot Feasibility Study**](https://www.asisawo.tech/research/explainable-ml-social-entrepreneurship-intention)<br/><sub>Logistic Regression, Random Forest and XGBoost on 302 students, explained with SHAP</sub> | First and corresponding author | Presented at ISBCE 2026, journal publication in progress |
 | [**Data-Collection Shortcuts in Lexical Phishing URL Detection: Measurement and the Limits of Repair**](https://github.com/AbdouSalamSisawo/Research_04_Phishing-url-detection-ML)<br/><sub>ROC-AUC fell from 0.950 to 0.746 on a newer external dataset, and the paper traces why</sub> | Co-author | Manuscript in preparation |
+
+---
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,php,c,html,css&theme=dark" alt="Python, TypeScript, JavaScript, Java, PHP, C, HTML, CSS" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,vite,nodejs,fastapi,laravel,django&theme=dark" alt="React, Next.js, Angular, Tailwind CSS, Vite, Node.js, FastAPI, Laravel, Django" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,sklearn,docker,git,github,vercel,figma&theme=dark" alt="PostgreSQL, MySQL, Supabase, Firebase, scikit-learn, Docker, Git, GitHub, Vercel, Figma" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square" alt="SHAP" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6" />
+</p>
 
 ---
 
