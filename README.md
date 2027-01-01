@@ -27,15 +27,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-I'm a final-year **Computer Science (Honours)** student at **Albukhary International University**, Malaysia. I build software and machine learning systems, and I research how to make their decisions explainable.
+I'm a final-year Computer Science (Honours) student at Albukhary International University (AIU) in Malaysia, originally from Banjul, The Gambia. I build web apps and machine learning systems, and my research is mostly about checking what a model has really learned and explaining its decisions.
 
-- 🎯 **Open to:** a **6-month internship starting March 2027** in Machine Learning, AI or Software Engineering, including **AI/ML Research Assistant** roles. [Let's talk](mailto:abdousalamsisawo@gmail.com)
-- 🔭 **Now:** ML Engineering Intern at **FlyRank AI**, working on embeddings, clustering and intent classification
-- 🛠️ **Leading:** the developer team of the Al-Quran and Islamic Club (AL-QISC) as First Deputy EXCO, ICT & Technical
-- 🔬 **Researching:** explainable ML for social entrepreneurship intention, and attention-based deep learning for DNA classification
-- 🌍 **From:** Banjul, The Gambia 🇬🇲, studying in Malaysia 🇲🇾
+In December 2026 a voting platform I built ran a real student election at my university, with 469 students casting a ballot. The same month my first journal article as a co-author was published, and a second paper was accepted.
+
+Right now I'm working on:
+
+- FYP Hub, my final-year project: a place for AIU students to run their projects and search past ones
+- A paper on why phishing URL detectors look better in testing than they are in practice
+- GCI World, the data science and machine learning course from the Matsuo Lab at the University of Tokyo
+
+**I'm looking for a six-month internship from March 2027** in AI/ML, AI research, data or software engineering, on-site in Malaysia or remote. I can start remote work now. [Email me](mailto:abdousalamsisawo@gmail.com) or [read my CV](https://www.asisawo.tech/cv).
 
 ---
 
